@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="data:," />
+    <title>홍석경 | Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-label="프로필 표지">
+        <div class="hero__frame">
+          <div class="hero__visual">
+            <img src="assets/hero.png" alt="은은한 분홍빛 천과 투명한 체인이 겹친 추상 이미지" />
+          </div>
+        </div>
+      </section>
+
+      <section class="profile" id="profile" aria-labelledby="profile-heading">
+        <div class="profile__canvas">
+          <p class="profile__eyebrow">PROFILE / ABOUT ME</p>
+
+          <div class="profile__identity">
+            <img class="profile__portrait" src="assets/profile.png" alt="홍석경 프로필 사진" />
+            <div class="profile__name-row">
+              <h1 id="profile-heading">홍석경</h1>
+              <span>HONG SEOKGYEONG</span>
+            </div>
+            <p class="profile__role">UI/UX · WEB DESIGN</p>
+            <span class="profile__small-rule" aria-hidden="true"></span>
+            <p class="profile__tools">Figma · HTML5 · CSS</p>
+          </div>
+
+          <div class="profile__information" aria-label="프로필 정보">
+            <section class="info-block info-block--education js-accordion" aria-labelledby="education-heading">
+              <h2 id="education-heading"><button class="info-block__trigger" type="button" aria-expanded="true" aria-controls="education-content">학력</button></h2>
+              <div class="info-block__content" id="education-content">
+                <p>고등학교 ooo 졸업</p>
+                <p>대학교 ooo 졸업</p>
+              </div>
+              <span class="info-block__rule" aria-hidden="true"></span>
+            </section>
+
+            <section class="info-block info-block--training js-accordion" aria-labelledby="training-heading">
+              <h2 id="training-heading"><button class="info-block__trigger" type="button" aria-expanded="true" aria-controls="training-content">교육 과정</button></h2>
+              <div class="info-block__content" id="training-content">
+                <p>AI기반 UIUX 웹디자인 &amp;웹퍼블리셔 양성과정</p>
+                <p class="info-block__subtext">(Figma,HTML5,CSS)</p>
+              </div>
+              <span class="info-block__rule" aria-hidden="true"></span>
+            </section>
+
+            <section class="info-block info-block--contact js-accordion" aria-labelledby="contact-heading">
+              <h2 id="contact-heading"><button class="info-block__trigger" type="button" aria-expanded="true" aria-controls="contact-content">연락처</button></h2>
+              <div class="info-block__content" id="contact-content">
+                <dl>
+                  <div><dt>E-MAIL</dt><dd>00000@000.COM</dd></div>
+                  <div><dt>PHONE</dt><dd>010-0000-0000</dd></div>
+                </dl>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

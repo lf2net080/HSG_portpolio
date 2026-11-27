@@ -1,0 +1,226 @@
+:root {
+  color: #252025;
+  background: #fff;
+  font-family: "Noto Sans KR", sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button { font: inherit; }
+
+.hero,
+.profile { width: 100%; background: #fff; }
+
+.hero { height: 950px; overflow: hidden; }
+.hero__frame {
+  position: relative;
+  width: min(100%, 1440px);
+  height: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.hero__visual { position: absolute; inset: 0; overflow: hidden; }
+.hero__visual img {
+  position: absolute;
+  top: 1px;
+  left: -179px;
+  width: 1687px;
+  height: 949px;
+  object-fit: cover;
+  max-width: none;
+  display: block;
+}
+
+.profile { min-height: 950px; overflow: hidden; }
+.profile__canvas {
+  width: min(100%, 1440px);
+  min-height: 950px;
+  position: relative;
+  margin: 0 auto;
+}
+.profile__eyebrow {
+  position: absolute;
+  top: 58px;
+  left: 82px;
+  margin: 0;
+  font: 500 18px/1.55 Inter, sans-serif;
+  color: #000;
+}
+.profile__identity {
+  position: absolute;
+  top: 156px;
+  left: 59px;
+  width: 420px;
+}
+.profile__portrait {
+  display: block;
+  width: 320px;
+  height: 411px;
+  margin: -25px 0 0 -41px;
+  object-fit: cover;
+}
+.profile__name-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 70px;
+  margin-left: -14px;
+  white-space: nowrap;
+}
+.profile__name-row h1 {
+  margin: 0;
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+.profile__name-row span {
+  font: 400 15px/1.55 Inter, sans-serif;
+  color: #000;
+  letter-spacing: -.015em;
+}
+.profile__role,
+.profile__tools {
+  margin: 0;
+  font: 400 17px/1.3 Inter, sans-serif;
+  color: #665a63;
+}
+.profile__role { margin-top: 62px; }
+.profile__small-rule {
+  display: block;
+  width: 63px;
+  height: 1px;
+  margin-top: 16px;
+  background: #e5dde1;
+}
+.profile__tools { margin-top: 17px; }
+
+.profile__information {
+  position: absolute;
+  top: 165px;
+  left: 684px;
+  width: 800px;
+}
+.info-block { position: relative; width: 100%; }
+.info-block--education { height: 200px; margin-bottom: 18px; }
+.info-block--training { height: 208px; margin-bottom: 18px; }
+.info-block--contact { height: 210px; }
+.info-block h2 { margin: 0; font-size: 23px; line-height: 28px; font-weight: 400; }
+.info-block__trigger {
+  display: block;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: #000;
+  text-align: left;
+  cursor: pointer;
+}
+.info-block__trigger:focus-visible { outline: 2px solid #665a63; outline-offset: 5px; }
+.info-block__content { overflow: hidden; }
+.info-block__rule {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #e5dde1;
+}
+.info-block--education .info-block__content { margin-top: 35px; }
+.info-block--education p {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.8;
+  font-weight: 500;
+}
+.info-block--training .info-block__content { margin-top: 34px; }
+.info-block--training p {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.8;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.info-block--training p.info-block__subtext {
+  margin-top: 9px;
+  color: #665a63;
+  font-size: 20px;
+  font-weight: 400;
+}
+.info-block--training .info-block__rule { bottom: 5px; }
+.info-block--contact .info-block__content { margin-top: 34px; }
+.info-block--contact dl { margin: 0; }
+.info-block--contact dl > div { display: grid; grid-template-columns: 160px 1fr; align-items: center; min-height: 57px; }
+.info-block--contact dt {
+  color: #887a84;
+  font: 400 20px/1.8 Inter, sans-serif;
+}
+.info-block--contact dd {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.8;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 1510px) and (min-width: 1025px) {
+  .profile__canvas { width: 100%; }
+  .profile__information { left: 45%; width: calc(55% - 44px); }
+  .info-block--training p { font-size: clamp(21px, 2vw, 30px); }
+  .info-block--contact dd { font-size: clamp(22px, 2.2vw, 32px); }
+}
+
+@media (max-width: 1024px) {
+  .hero { height: min(80vh, 800px); }
+  .hero__visual img { width: 100%; height: 100%; left: 0; top: 0; }
+  .profile { min-height: 0; }
+  .profile__canvas { min-height: 0; padding: 48px 6vw 100px; }
+  .profile__eyebrow,
+  .profile__identity,
+  .profile__information { position: static; }
+  .profile__eyebrow { font-size: 14px; }
+  .profile__identity { width: 100%; margin-top: 48px; }
+  .profile__portrait { width: 280px; height: 360px; margin: 0; }
+  .profile__name-row { margin: 28px 0 0; }
+  .profile__name-row h1 { font-size: 42px; }
+  .profile__role { margin-top: 26px; }
+  .profile__information { width: 100%; margin-top: 70px; }
+  .info-block--education,
+  .info-block--training,
+  .info-block--contact { height: auto; min-height: 0; margin: 0; padding: 25px 0 36px; }
+  .info-block__rule { bottom: 0; }
+  .info-block--training .info-block__rule { bottom: 0; }
+  .info-block--education .info-block__content,
+  .info-block--training .info-block__content,
+  .info-block--contact .info-block__content { margin-top: 24px; }
+  .info-block--education p,
+  .info-block--contact dd { font-size: clamp(20px, 3vw, 30px); }
+  .info-block--training p { font-size: clamp(19px, 2.8vw, 28px); white-space: normal; }
+}
+
+@media (max-width: 600px) {
+  .hero { height: 62vh; min-height: 420px; }
+  .hero__visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .profile__canvas { padding: 32px 24px 72px; }
+  .profile__identity { margin-top: 38px; }
+  .profile__portrait { width: min(100%, 260px); height: auto; aspect-ratio: 320 / 411; }
+  .profile__name-row { gap: 8px; }
+  .profile__name-row h1 { font-size: 38px; }
+  .profile__name-row span { font-size: 11px; }
+  .profile__role,
+  .profile__tools { font-size: 15px; }
+  .profile__information { margin-top: 54px; }
+  .info-block h2 { font-size: 19px; }
+  .info-block--education p,
+  .info-block--contact dd { font-size: 20px; }
+  .info-block--training p { font-size: 19px; word-break: keep-all; }
+  .info-block--training p.info-block__subtext { font-size: 15px; }
+  .info-block--contact dl > div { grid-template-columns: 88px minmax(0, 1fr); min-height: 52px; }
+  .info-block--contact dt { font-size: 14px; }
+  .info-block--contact dd { font-size: clamp(16px, 4.2vw, 20px); white-space: normal; overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
