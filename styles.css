@@ -6,9 +6,19 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; }
 button { font: inherit; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 .hero,
 .profile { width: 100%; background: #fff; }
@@ -31,6 +41,32 @@ button { font: inherit; }
   object-fit: cover;
   max-width: none;
   display: block;
+}
+.hero__intro {
+  position: absolute;
+  z-index: 1;
+  right: 53px;
+  bottom: 54px;
+  width: 841px;
+  height: 207px;
+  background: rgba(211, 195, 203, .76);
+  color: #000;
+  font: 400 20px/1.2 Inter, sans-serif;
+}
+.hero__intro p { margin: 0; }
+.hero__intro-name,
+.hero__intro-title { position: absolute; left: 103px; }
+.hero__intro-name { top: 30px; }
+.hero__intro-title { top: 75px; font-size: 30px; white-space: nowrap; }
+.hero__intro-footer {
+  position: absolute;
+  right: 35px;
+  bottom: 30px;
+  left: 103px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
 }
 
 .profile { min-height: 950px; overflow: hidden; }
@@ -164,6 +200,69 @@ button { font: inherit; }
   white-space: nowrap;
 }
 
+.projects {
+  height: 950px;
+  overflow: hidden;
+  background: #fff;
+}
+.projects__stage {
+  position: relative;
+  width: min(100%, 1440px);
+  height: 100%;
+  margin: 0 auto;
+}
+.projects__track {
+  position: absolute;
+  top: 145px;
+  left: 20px;
+  display: flex;
+  gap: 40px;
+  width: max-content;
+}
+.project-card {
+  position: relative;
+  flex: 0 0 1160px;
+  width: 1160px;
+  height: 660px;
+  margin: 0;
+  overflow: hidden;
+  background: #cecece;
+}
+.project-card img {
+  position: absolute;
+  top: -10px;
+  left: -12px;
+  display: block;
+  width: 1057px;
+  height: 705px;
+  object-fit: fill;
+  max-width: none;
+}
+
+.closing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  min-height: 456px;
+  padding: 48px 24px;
+  overflow: hidden;
+  background: #f5e8e9 url("assets/closing.png") center / cover no-repeat;
+}
+.closing__statement {
+  position: relative;
+  width: 100%;
+  max-width: 495px;
+  margin: 0;
+  color: #111;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-align: center;
+  word-break: keep-all;
+}
+.closing__word { display: inline-block; white-space: nowrap; }
+.closing__char { display: inline-block; transform-origin: center; }
+
 @media (max-width: 1510px) and (min-width: 1025px) {
   .profile__canvas { width: 100%; }
   .profile__information { left: 45%; width: calc(55% - 44px); }
@@ -174,6 +273,23 @@ button { font: inherit; }
 @media (max-width: 1024px) {
   .hero { height: min(80vh, 800px); }
   .hero__visual img { width: 100%; height: 100%; left: 0; top: 0; }
+  .hero__intro {
+    right: 6vw;
+    bottom: 6vw;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: calc(100% - 12vw);
+    height: auto;
+    min-height: 190px;
+    padding: 24px 28px;
+  }
+  .hero__intro-name,
+  .hero__intro-title,
+  .hero__intro-footer { position: static; }
+  .hero__intro-title { font-size: clamp(22px, 3vw, 30px); white-space: normal; }
+  .hero__intro-footer { margin-top: auto; }
+  .hero__intro-footer p { font-size: clamp(14px, 2vw, 20px); }
   .profile { min-height: 0; }
   .profile__canvas { min-height: 0; padding: 48px 6vw 100px; }
   .profile__eyebrow,
@@ -197,11 +313,33 @@ button { font: inherit; }
   .info-block--education p,
   .info-block--contact dd { font-size: clamp(20px, 3vw, 30px); }
   .info-block--training p { font-size: clamp(19px, 2.8vw, 28px); white-space: normal; }
+  .projects { height: auto; overflow: visible; }
+  .projects__stage { height: auto; padding: 64px 6vw; }
+  .projects__track {
+    position: static;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .project-card {
+    flex-basis: min(82vw, 800px);
+    width: min(82vw, 800px);
+    height: auto;
+    aspect-ratio: 1160 / 660;
+    scroll-snap-align: start;
+  }
+  .project-card img { top: -1.5%; left: -1%; width: 91.12%; height: 106.82%; }
 }
 
 @media (max-width: 600px) {
   .hero { height: 62vh; min-height: 420px; }
   .hero__visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .hero__intro { right: 24px; bottom: 24px; width: calc(100% - 48px); min-height: 190px; padding: 20px; gap: 12px; }
+  .hero__intro-name { font-size: 15px; }
+  .hero__intro-title { font-size: clamp(18px, 5.7vw, 24px); }
+  .hero__intro-footer p { font-size: 12px; }
   .profile__canvas { padding: 32px 24px 72px; }
   .profile__identity { margin-top: 38px; }
   .profile__portrait { width: min(100%, 260px); height: auto; aspect-ratio: 320 / 411; }
@@ -219,8 +357,21 @@ button { font: inherit; }
   .info-block--contact dl > div { grid-template-columns: 88px minmax(0, 1fr); min-height: 52px; }
   .info-block--contact dt { font-size: 14px; }
   .info-block--contact dd { font-size: clamp(16px, 4.2vw, 20px); white-space: normal; overflow-wrap: anywhere; }
+  .projects__stage { padding: 48px 24px; }
+  .projects__track { gap: 16px; }
+  .project-card { flex-basis: min(85vw, 540px); width: min(85vw, 540px); }
+  .closing { min-height: 320px; padding: 40px 24px; }
+  .closing__statement { font-size: clamp(18px, 4.5vw, 24px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  .projects { height: auto; overflow: visible; }
+  .projects__stage { height: auto; padding: 80px 24px; }
+  .projects__track {
+    position: static;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .project-card { scroll-snap-align: start; }
 }
