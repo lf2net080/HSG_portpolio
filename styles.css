@@ -45,8 +45,8 @@ button { font: inherit; }
 .hero__intro {
   position: absolute;
   z-index: 1;
-  right: 53px;
-  bottom: 54px;
+  right: 60px;
+  bottom: 61px;
   width: 841px;
   height: 207px;
   background: rgba(211, 195, 203, .76);
@@ -226,18 +226,61 @@ button { font: inherit; }
   height: 660px;
   margin: 0;
   overflow: hidden;
-  background: #cecece;
 }
-.project-card img {
+.project-card--first { background: linear-gradient(203.259deg, rgba(213, 213, 213, .8) 32.225%, rgba(111, 111, 111, .8) 75.827%); }
+.project-card--second { background: linear-gradient(206.823deg, rgba(237, 237, 237, .8) 28.499%, rgba(135, 135, 135, .8) 83.242%); }
+.project-card--third { background: linear-gradient(212.038deg, rgba(255, 255, 255, .8) 30.553%, rgba(153, 153, 153, .8) 79.451%); }
+.project-card__image {
   position: absolute;
-  top: -10px;
-  left: -12px;
   display: block;
-  width: 1057px;
-  height: 705px;
   object-fit: fill;
   max-width: none;
+  pointer-events: none;
 }
+.project-card--first .project-card__image { top: 132px; left: 96px; width: 1009px; height: 673px; }
+.project-card--second .project-card__image { top: 0; left: 86px; width: 989px; height: 660px; }
+.project-card--third .project-card__image { top: 0; left: 67px; width: 1026px; height: 684px; }
+.project-card__actions {
+  position: absolute;
+  z-index: 1;
+  bottom: 40px;
+  left: 50%;
+  display: flex;
+  gap: 24px;
+  transform: translateX(-50%);
+}
+.project-card__button {
+  min-height: 44px;
+  padding: 9px 32px;
+  border: 1px solid rgba(255, 255, 255, .8);
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font: 400 16px/1.5 Roboto, sans-serif;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+.project-card__button[data-project-action="웹사이트"] { background: rgba(255, 255, 255, .3); }
+.project-card__button:hover,
+.project-card__button:focus-visible { background: rgba(255, 255, 255, .16); }
+.project-card__button[data-project-action="웹사이트"]:hover,
+.project-card__button[data-project-action="웹사이트"]:focus-visible { background: rgba(255, 255, 255, .4); }
+.project-card__button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.project-card__notice {
+  position: absolute;
+  z-index: 2;
+  right: 24px;
+  bottom: 100px;
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: rgba(37, 32, 37, .82);
+  color: #fff;
+  font-size: 14px;
+}
+.project-card__notice[hidden] { display: none; }
 
 .closing {
   display: grid;
@@ -330,7 +373,12 @@ button { font: inherit; }
     aspect-ratio: 1160 / 660;
     scroll-snap-align: start;
   }
-  .project-card img { top: -1.5%; left: -1%; width: 91.12%; height: 106.82%; }
+  .project-card--first .project-card__image { top: 20%; left: 8.28%; width: 86.98%; height: 101.97%; }
+  .project-card--second .project-card__image { top: 0; left: 7.41%; width: 85.26%; height: 100%; }
+  .project-card--third .project-card__image { top: 0; left: 5.78%; width: 88.45%; height: 103.64%; }
+  .project-card__actions { bottom: 6%; gap: clamp(4px, 1.3vw, 12px); }
+  .project-card__button { min-height: 0; padding: clamp(5px, 1vw, 9px) clamp(8px, 2vw, 20px); font-size: clamp(9px, 1.5vw, 14px); }
+  .project-card__notice { right: 12px; bottom: 18%; font-size: 12px; }
 }
 
 @media (max-width: 600px) {
@@ -360,6 +408,7 @@ button { font: inherit; }
   .projects__stage { padding: 48px 24px; }
   .projects__track { gap: 16px; }
   .project-card { flex-basis: min(85vw, 540px); width: min(85vw, 540px); }
+  .project-card__button { min-height: 38px; padding: 6px 10px; font-size: 11px; }
   .closing { min-height: 320px; padding: 40px 24px; }
   .closing__statement { font-size: clamp(18px, 4.5vw, 24px); }
 }

@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="data:," />
-    <title>홍석경 | Profile</title>
+    <title>홍석경 | Web Designer Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&family=Roboto:wght@400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
@@ -83,14 +83,32 @@
         <h2 class="visually-hidden" id="projects-heading">프로젝트</h2>
         <div class="projects__stage">
           <div class="projects__track">
-            <figure class="project-card" aria-label="프로젝트 목업 1">
-              <img src="assets/project.png" alt="AX EXPERIENCE INNOVATOR 웹 프로젝트 목업" />
+            <figure class="project-card project-card--first" aria-label="첫 번째 프로젝트 목업">
+              <img class="project-card__image" src="assets/project-1-v3.png" alt="앞면과 뒷면이 겹쳐진 은색 스마트폰 목업" />
+              <figcaption class="project-card__actions" aria-label="첫 번째 프로젝트 자료">
+                <button class="project-card__button" type="button" data-project-action="웹사이트" aria-label="첫 번째 프로젝트 웹사이트 보기">WEDSITE</button>
+                <button class="project-card__button" type="button" data-project-action="작업 과정" aria-label="첫 번째 프로젝트 작업 과정 보기">PROCESS</button>
+                <button class="project-card__button" type="button" data-project-action="PDF" aria-label="첫 번째 프로젝트 PDF 보기">PDF</button>
+              </figcaption>
+              <p class="project-card__notice" role="status" hidden></p>
             </figure>
-            <figure class="project-card" aria-label="프로젝트 목업 2">
-              <img src="assets/project.png" alt="" />
+            <figure class="project-card project-card--second" aria-label="두 번째 프로젝트 목업">
+              <img class="project-card__image" src="assets/project-2-v3.png" alt="오른쪽을 향해 놓인 은색 스마트폰 목업" />
+              <figcaption class="project-card__actions" aria-label="두 번째 프로젝트 자료">
+                <button class="project-card__button" type="button" data-project-action="웹사이트" aria-label="두 번째 프로젝트 웹사이트 보기">WEDSITE</button>
+                <button class="project-card__button" type="button" data-project-action="작업 과정" aria-label="두 번째 프로젝트 작업 과정 보기">PROCESS</button>
+                <button class="project-card__button" type="button" data-project-action="PDF" aria-label="두 번째 프로젝트 PDF 보기">PDF</button>
+              </figcaption>
+              <p class="project-card__notice" role="status" hidden></p>
             </figure>
-            <figure class="project-card" aria-label="프로젝트 목업 3">
-              <img src="assets/project.png" alt="" />
+            <figure class="project-card project-card--third" aria-label="세 번째 프로젝트 목업">
+              <img class="project-card__image" src="assets/project-3-v3.png" alt="뒷면이 보이는 은색 스마트폰 목업" />
+              <figcaption class="project-card__actions" aria-label="세 번째 프로젝트 자료">
+                <button class="project-card__button" type="button" data-project-action="웹사이트" aria-label="세 번째 프로젝트 웹사이트 보기">WEDSITE</button>
+                <button class="project-card__button" type="button" data-project-action="작업 과정" aria-label="세 번째 프로젝트 작업 과정 보기">PROCESS</button>
+                <button class="project-card__button" type="button" data-project-action="PDF" aria-label="세 번째 프로젝트 PDF 보기">PDF</button>
+              </figcaption>
+              <p class="project-card__notice" role="status" hidden></p>
             </figure>
           </div>
         </div>

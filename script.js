@@ -1,5 +1,17 @@
 /* Scroll motion follows the annotations on the portfolio design. */
 $(function () {
+  $(".project-card__button").on("click", function () {
+    const $notice = $(this).closest(".project-card").find(".project-card__notice");
+    $notice
+      .stop(true, true)
+      .text(`${this.dataset.projectAction} 자료는 아직 연결되지 않았습니다.`)
+      .removeAttr("hidden")
+      .hide()
+      .fadeIn(180)
+      .delay(2200)
+      .fadeOut(220, () => $notice.attr("hidden", true));
+  });
+
   if (!window.gsap || !window.ScrollTrigger) return;
 
   gsap.registerPlugin(ScrollTrigger);
