@@ -1,0 +1,16 @@
+- main [ref=f1e2]:
+  - region "프로필 표지" [ref=f1e3]:
+    - img "은은한 분홍빛 천과 투명한 체인이 겹친 추상 이미지" [ref=f1e6]
+  - region "홍석경" [ref=f1e7]:
+    - generic [ref=f1e8]:
+      - paragraph [ref=f1e9]: PROFILE / ABOUT ME
+      - generic "프로필 정보" [ref=f1e10]:
+        - region "학력" [ref=f1e11]:
+          - heading [level=2] [ref=f1e12]:
+            - button "학력" [ref=f1e13] [cursor=pointer]
+        - region "교육 과정" [ref=f1e15]:
+          - heading [level=2] [ref=f1e16]:
+            - button "교육 과정" [ref=f1e17] [cursor=pointer]
+        - region "연락처" [ref=f1e19]:
+          - heading [level=2] [ref=f1e20]:
+            - button "연락처" [ref=f1e21] [cursor=pointer]

@@ -1,0 +1,60 @@
+- main [ref=f1e2]:
+  - region "프로필 표지" [ref=f1e3]:
+    - img "은은한 분홍빛 천과 투명한 체인이 겹친 추상 이미지" [ref=f1e6]
+  - region "홍석경" [ref=f1e7]:
+    - generic [ref=f1e8]:
+      - paragraph [ref=f1e9]: PROFILE / ABOUT ME
+      - generic [ref=f1e10]:
+        - img "홍석경 프로필 사진" [ref=f1e11]
+        - generic [ref=f1e12]:
+          - heading "홍석경" [level=1] [ref=f1e13]
+          - generic [ref=f1e14]: HONG SEOKGYEONG
+        - paragraph [ref=f1e15]: UI/UX · WEB DESIGN
+        - paragraph [ref=f1e17]: Figma · HTML5 · CSS
+      - generic "프로필 정보" [ref=f1e18]:
+        - region "학력" [ref=f1e19]:
+          - heading [level=2] [ref=f1e20]:
+            - button "학력" [ref=f1e21] [cursor=pointer]
+        - region "교육 과정" [ref=f1e23]:
+          - heading [level=2] [ref=f1e24]:
+            - button "교육 과정" [ref=f1e25] [cursor=pointer]
+        - region "연락처" [ref=f1e27]:
+          - heading [level=2] [ref=f1e28]:
+            - button "연락처" [ref=f1e29] [cursor=pointer]
+  - region "프로젝트" [ref=f1e30]:
+    - heading "프로젝트" [level=2] [ref=f1e31]
+    - generic [ref=f1e33]:
+      - figure "프로젝트 목업 1" [ref=f1e34]:
+        - img "AX EXPERIENCE INNOVATOR 웹 프로젝트 목업" [ref=f1e35]
+      - figure "프로젝트 목업 2" [ref=f1e36]
+      - figure "프로젝트 목업 3" [ref=f1e37]
+  - region "마무리 소개" [ref=f1e38]:
+    - paragraph [ref=f1e39]:
+      - generic [aria-hidden] [ref=f1e40]:
+        - generic [ref=f1e41]:
+          - generic [ref=f1e42]: 가
+          - generic [ref=f1e43]: 장
+        - generic [ref=f1e44]:
+          - generic [ref=f1e45]: 나
+          - generic [ref=f1e46]: 다
+          - generic [ref=f1e47]: 움
+          - generic [ref=f1e48]: 을
+        - generic [ref=f1e49]:
+          - generic [ref=f1e50]: 표
+          - generic [ref=f1e51]: 현
+          - generic [ref=f1e52]: 하
+          - generic [ref=f1e53]: 는
+        - generic [ref=f1e54]:
+          - generic [ref=f1e55]: 디
+          - generic [ref=f1e56]: 자
+          - generic [ref=f1e57]: 이
+          - generic [ref=f1e58]: 너
+        - generic [ref=f1e59]:
+          - generic [ref=f1e60]: 홍
+          - generic [ref=f1e61]: 석
+          - generic [ref=f1e62]: 경
+          - generic [ref=f1e63]: 입
+          - generic [ref=f1e64]: 니
+          - generic [ref=f1e65]: 다
+          - generic [ref=f1e66]: .
+      - generic [ref=f1e67]: 가장 나다움을 표현하는 디자이너 홍석경입니다.
