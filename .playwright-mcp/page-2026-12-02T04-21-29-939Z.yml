@@ -1,0 +1,44 @@
+- generic [active] [ref=f4e1]:
+  - link "프로필로 건너뛰기" [ref=f4e2] [cursor=pointer]:
+    - /url: "#profile"
+  - main [ref=f4e3]:
+    - region "포트폴리오 배너" [ref=f4e4]:
+      - img "Portfolio" [ref=f4e8]
+    - region "PROFILE / ABOUT ME" [ref=f4e9]:
+      - generic [ref=f4e10]:
+        - heading "PROFILE / ABOUT ME" [level=1] [ref=f4e11]
+        - generic [ref=f4e12]:
+          - img "홍석경 프로필 사진" [ref=f4e13]
+          - generic [ref=f4e14]:
+            - strong [ref=f4e15]: 홍석경
+            - generic [ref=f4e16]: HONG SEOKGYEONG
+          - paragraph [ref=f4e17]: UI/UX · WEB DESIGN
+          - paragraph [ref=f4e19]: Figma · HTML5 · CSS
+        - generic [ref=f4e20]:
+          - region "학력" [ref=f4e21]:
+            - heading "학력" [level=2] [ref=f4e22]
+            - generic:
+              - paragraph [ref=f4e23]: 고등학교 ooo 졸업
+              - paragraph [ref=f4e24]: 대학교 ooo 졸업
+          - region "교육 과정" [ref=f4e25]:
+            - heading "교육 과정" [level=2] [ref=f4e26]
+            - generic:
+              - paragraph [ref=f4e27]: AI기반 UIUX 웹디자인 &웹퍼블리셔 양성과정
+              - paragraph [ref=f4e28]: (Figma,HTML5,CSS)
+          - region "연락처" [ref=f4e29]:
+            - heading "연락처" [level=2] [ref=f4e30]
+            - generic:
+              - generic [ref=f4e31]:
+                - generic [ref=f4e32]: E-MAIL
+                - paragraph [ref=f4e33]: 00000@000.COM
+              - generic [ref=f4e34]:
+                - generic [ref=f4e35]: PHONE
+                - paragraph [ref=f4e36]: 010-0000-0000
+  - generic "엘리베이터 인트로" [ref=f4e37]:
+    - generic [ref=f4e38]:
+      - img "2026 Personal Portfolio, HongSeokGyeong" [ref=f4e52]
+      - generic "엘리베이터 000층" [ref=f4e58]: ASCENDING
+      - generic [ref=f4e86]:
+        - button "인트로 다시 재생" [ref=f4e87] [cursor=pointer]
+        - button "엘리베이터 문 열기" [ref=f4e88] [cursor=pointer]
+    - button "SKIP INTRO" [ref=f4e89] [cursor=pointer]: SKIP INTRO ↗

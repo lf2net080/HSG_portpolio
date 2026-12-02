@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202124">
+  <link rel="icon" href="data:,">
+  <title>홍석경 | Web Designer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/jquery.min.js"></script>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="is-intro-playing">
+  <a class="skip-link" href="#profile">프로필로 건너뛰기</a>
+
+  <main>
+    <section class="banner" id="banner" aria-label="포트폴리오 배너">
+      <div class="banner-gradient" aria-hidden="true"></div>
+      <div class="banner-art">
+        <div class="banner-ornament"><img src="assets/banner-metal-ornament.png" alt="" width="1774" height="887"></div>
+        <img class="banner-logo" src="assets/banner-portfolio-logo.png" alt="Portfolio" width="1983" height="793">
+        <img class="banner-sparkle" src="assets/banner-sparkle.png" alt="" width="1536" height="1024">
+      </div>
+    </section>
+
+    <section class="profile" id="profile" aria-labelledby="profile-heading">
+      <div class="profile-inner">
+        <h1 id="profile-heading" class="profile-heading">PROFILE / ABOUT ME</h1>
+        <div class="profile-left">
+          <img class="profile-photo" src="assets/profile.png" alt="홍석경 프로필 사진" width="320" height="411">
+          <div class="profile-name"><strong>홍석경</strong><span>HONG SEOKGYEONG</span></div>
+          <p class="profile-role">UI/UX · WEB DESIGN</p>
+          <span class="profile-rule" aria-hidden="true"></span>
+          <p class="profile-tools">Figma · HTML5 · CSS</p>
+        </div>
+        <div class="profile-details">
+          <section class="detail-block" aria-labelledby="education-heading">
+            <h2 id="education-heading">학력</h2>
+            <div class="detail-content">
+              <p>고등학교 ooo 졸업</p>
+              <p>대학교 ooo 졸업</p>
+            </div>
+          </section>
+          <section class="detail-block" aria-labelledby="training-heading">
+            <h2 id="training-heading">교육 과정</h2>
+            <div class="detail-content">
+              <p class="training-title">AI기반 UIUX 웹디자인 &amp;웹퍼블리셔 양성과정</p>
+              <p class="training-tools">(Figma,HTML5,CSS)</p>
+            </div>
+          </section>
+          <section class="detail-block contact-block" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">연락처</h2>
+            <div class="detail-content">
+              <div class="contact-row"><span>E-MAIL</span><p>00000@000.COM</p></div>
+              <div class="contact-row"><span>PHONE</span><p>010-0000-0000</p></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="intro" id="intro" aria-label="엘리베이터 인트로">
+    <div class="elevator-camera">
+    <div class="elevator-stage" id="elevator-stage">
+      <div class="wall"></div>
+      <div class="wall-seam wall-seam-left"></div>
+      <div class="wall-seam wall-seam-right"></div>
+      <div class="casing">
+        <img src="assets/elevator-casing.png" alt="" width="689" height="1024">
+        <div class="cavity"></div>
+        <div class="portal-preview" aria-hidden="true">
+          <img src="assets/banner-portfolio-logo.png" alt="" width="1983" height="793">
+        </div>
+        <div class="jamb jamb-left"></div><div class="jamb jamb-right"></div>
+        <div class="header-shadow"></div>
+      </div>
+      <div class="elevator-door door-left">
+        <img class="door-metal" src="assets/left-door.png" alt="" width="1028" height="1530">
+        <div class="door-top-shadow"></div><div class="door-bottom-shadow"></div>
+        <div class="door-edge door-edge-outer"></div><div class="door-edge door-edge-center"></div>
+        <img class="nameplate" src="assets/portfolio-nameplate.png" alt="2026 Personal Portfolio, HongSeokGyeong" width="1774" height="887">
+        <img class="left-sticker" src="assets/left-sticker.png" alt="" width="1983" height="793">
+      </div>
+      <div class="elevator-door door-right">
+        <img class="door-metal" src="assets/right-door.png" alt="" width="1028" height="1529">
+        <div class="door-top-shadow"></div><div class="door-bottom-shadow"></div>
+        <div class="door-edge door-edge-outer"></div><div class="door-edge door-edge-center"></div>
+        <img class="ribbon" src="assets/ribbon.png" alt="" width="941" height="1672">
+        <img class="right-sticker" src="assets/right-sticker.png" alt="" width="1774" height="887">
+      </div>
+      <div class="floor-indicator" aria-label="엘리베이터 0층">
+        <img class="indicator-housing" src="assets/floor-housing.png" alt="">
+        <div class="indicator-screen">
+          <img class="indicator-arrow" src="assets/up-arrow.svg" alt="">
+          <div class="digits" id="digits" aria-hidden="true"></div>
+          <span class="indicator-label">ASCENDING</span>
+        </div>
+      </div>
+      <div class="control-panel">
+        <img class="panel-metal" src="assets/control-panel.png" alt="">
+        <button type="button" class="panel-button panel-button-up" id="replay-button" aria-label="인트로 다시 재생"><img src="assets/up-button.svg" alt=""></button>
+        <button type="button" class="panel-button panel-button-open" id="open-button" aria-label="엘리베이터 문 열기"><img src="assets/open-button.svg" alt=""></button>
+      </div>
+    </div>
+    </div>
+    <button class="intro-skip" id="skip-intro" type="button">SKIP INTRO <span aria-hidden="true">↗</span></button>
+  </div>
+</body>
+</html>
